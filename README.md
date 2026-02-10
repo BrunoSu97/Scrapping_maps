@@ -83,7 +83,6 @@ rpa-google-maps/
 - `openpyxl>=3.1.0` — Geração de planilhas Excel
 
 ## Dependências
-
 ## Instalação
 
 ### 1. Clonar o repositório
@@ -161,6 +160,18 @@ O arquivo `automation.log` registra toda a execução com 5 níveis:
 | `CRITICAL` | Falhas graves que interrompem a automação |
 
 Formato: `2026-01-28 14:30:00 [INFO] Mensagem aqui`
+
+<<<<<<< HEAD
+## Exemplo de Output
+
+### Estrutura de Dados Coletados
+
+Para cada estabelecimento coletado, a automação extrai:
+=======
+## Dados Coletados
+
+Para cada estabelecimento:
+>>>>>>> 3754afdd5805ba6b361bd0b6762225c9611073f4
 
 ## Exemplo de Output
 
